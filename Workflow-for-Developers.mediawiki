@@ -14,3 +14,7 @@ We have adopted the workflow from developers from
 
 To update your code from the original repository run:
     git fetch upstream
+
+==Adding Changes==
+
+Please follow the workflow on [http://docs.astropy.org/en/latest/development/workflow/development_workflow.html astropy developer workflow]
