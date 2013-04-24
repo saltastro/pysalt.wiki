@@ -3,13 +3,14 @@ We have adopted the workflow from developers from
 
 ==Overview==
 
-# Create a fork.  This is done by clicking on the fork button on the saltastro/pysalt page
-# Clone into your workspace
+1. Create a fork.  This is done by clicking on the fork button on the saltastro/pysalt page
+2. Clone into your workspace
    git clone git@github.com:your-user-name/pysalt.git
    cd pysalt
-# Add the original repository upstream for keeping your version up to date.
+3. Add the original repository upstream for keeping your version up to date.
     git remote add upstream git@github.com:saltastro/pysalt.git
 
 ==Updating your code==
 
-To update your code from the 
+To update your code from the original repository run:
+    git fetch upstream
