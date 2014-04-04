@@ -5,6 +5,6 @@ If you are downloading the package for the first time, we currently suggest that
 * [Instructions for installing PySALT](https://github.com/saltastro/pysalt/blob/master/README)
 * [[Dependencies of PySALT Development Version]]
 * OS Specific Instructions
-** [[Installing PySALT Development Version on Ubuntu 12.04 |Ubuntu 12.04]]
-** [[Installing PySALT Development Version on Mac OS X 10.7 Lion | Mac OS X 10.7 Lion]]
+* * [[Installing PySALT Development Version on Ubuntu 12.04 |Ubuntu 12.04]]
+**  [[Installing PySALT Development Version on Mac OS X 10.7 Lion | Mac OS X 10.7 Lion]]
 * [[Installing PySALT Development Version ]]
