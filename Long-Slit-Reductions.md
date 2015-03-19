@@ -88,36 +88,36 @@ Or alternativily, fill in the bit before /pysalt/ with the path to the pysalt ve
 
 All spectroscopic reductions are done using the saltspec package.  These include wavelength calibration, sky subtraction, aperture calibration, and flux calibration.  
 
-After loading the '''saltspec''' package, the first step is to determine the wavelength calibration for your data.   The wavelength calibration is done by identifying lines of a known spectra in an Arc lamp. 
+After loading the `saltspec` package, the first step is to determine the wavelength calibration for your data.   The wavelength calibration is done by identifying lines of a known spectra in an Arc lamp. 
 Download the appropriate (check the 'LAMPID' header in the ARC fits file) line atlas from http://pysalt.salt.ac.za/lineatlas/lineatlas.html .
 
-See https://sciencewiki.salt.ac.za/index.php/SALTSPEC_Wavelength_Calibration_Tutorial for usage details of the task '''specidentify'''. 
+See https://sciencewiki.salt.ac.za/index.php/SALTSPEC_Wavelength_Calibration_Tutorial for usage details of the task `specidentify`. 
 
- '''specidentify'''(images='mfcbxgpP201205010026.fits', linelist='Ar.txt', outfile='db.sol', guesstype='rss', guessfile="", 
+    specidentify(images='mfcbxgpP201205010026.fits', linelist='Ar.txt', outfile='db.sol', guesstype='rss', guessfile="", 
     automethod='Matchlines', function='legendre', order='3', rstep='200', rstart='middlerow', mdiff='20', thresh='3', niter='5', 
     startext='0', inter='yes', clobber='no', logfile='salt.log', verbose='yes')
 
-The next step is rectify the images.  We are going to apply the same wavelength calibration to the target observation.  This can be done using '''specrectify''':
+The next step is rectify the images.  We are going to apply the same wavelength calibration to the target observation.  This can be done using `specrectify`:
 
- '''specrectify'''(images='mfcbxgpP201205010024.fits,mfcbxgpP201205010025.fits',  outimages="", outpref='x', solfile='db.sol', 
+    specrectify(images='mfcbxgpP201205010024.fits,mfcbxgpP201205010025.fits',  outimages="", outpref='x', solfile='db.sol', 
     caltype='line',  function='legendre', order='3', inttype='interp', w1='None', w2='None', dw='None', nw='None', blank='0.0', 
     clobber='yes', logfile='salt.log', verbose='yes')
 
 ## Extraction of Spectra
 
-Then we will sky-subtract the target observation.  At the moment, this is best done by identifying a sky section in the image.  So it will be helpful to bring image mfcbxgpP201111050105.fits up in a ds9 image and identify an off-sky portion for the image.  This can be done using specsky.
+Then we will sky-subtract the target observation.  At the moment, this is best done by identifying a sky section in the image.  So it will be helpful to bring image mfcbxgpP201111050105.fits up in a ds9 image and identify an off-sky portion for the image.  This can be done using `specsky`.
 
- '''specsky'''(images='xmfcbxgpP*.fits', outimages="", outpref='s', method='normal', section='[800:1000]', clobber='yes', 
+   specsky(images='xmfcbxgpP*.fits', outimages="", outpref='s', method='normal', section='[800:1000]', clobber='yes', 
     logfile='salt.log', verbose='yes')
 
 Finally we will extract the 1-D spectra.  After examining the image, identify the region to extract and run specextract.
 
- '''specextract'''(images='sxmfcbxgpP201205010024.fits', outfile='agn.txt', method='normal', section='[1006:1050]', thresh='3.0', 
+    specextract(images='sxmfcbxgpP201205010024.fits', outfile='agn.txt', method='normal', section='[1006:1050]', thresh='3.0', 
     minsize='3.0', outformat='ascii', convert='yes', clobber='yes', logfile='salt.log', verbose='yes')
 
 ## Flux Calibration
 
-After extracting the spectra, sensitivity curves and flux calibration can be completed with '''specsens''' and '''speccal'''.    Extinction curves and calibration spectra are available as part of the PySALT data package.
+After extracting the spectra, sensitivity curves and flux calibration can be completed with `specsens` and `speccal`.    Extinction curves and calibration spectra are available as part of the PySALT data package.
 
 ## Expected Result
 
