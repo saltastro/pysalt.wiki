@@ -22,10 +22,10 @@ The observations were made with the RSS spectrograph at moderate resolution.   A
 Most of the basic data reductions are already done by the pipeline, but we can step through this process to replicate what the pipeline is doing.   All the tasks are available to use in PyRAF and the basic data reductions for SALT are done using the '''saltred''' package.   The package can be loaded by starting PyRAF:
 
    ->   pyraf 
-   -->  pysalt  
-   -->  saltred 
+   -->  pysalt   
+   -->  saltred   
 
-If the package has successfully been installed, you should see the '''pysalt''' and '''saltred''' packages load.  
+If the package has successfully been installed, you should see the `pysalt` and `saltred` packages load.  
 
 All of the tasks can be run from the '''command line''' or from epar and then executed.   HELP files are also available for each of the tasks. 
 
