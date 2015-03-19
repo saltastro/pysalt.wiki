@@ -4,15 +4,15 @@ his tutorial goes through all the steps to produce flux- and wavelength-calibrat
 
 The following data files will be used for this tutorial.  They include observations of a relatively bright AGN to monitor its variability.   The files include observations to fully calibrate the data and include the following files:
 
-  P201205010024.fits[0][0][short]: MCG-6-30-15
-  P201205010025.fits[0][0][short]: MCG-6-30-15
-  P201205010026.fits[0][0][short]: ARC
-  P201205010027.fits[0][0][short]: FLAT
-  P201205010028.fits[0][0][short]: FLAT
-  P201205010029.fits[0][0][short]: FLAT
-  P201205010030.fits[0][0][short]: FLAT
-  P201205010031.fits[0][0][short]: FLAT
-  P201205010057.fits[0][0][short]: LTT4364
+`  P201205010024.fits[0][0][short]: MCG-6-30-15`
+  `P201205010025.fits[0][0][short]: MCG-6-30-15`
+  `P201205010026.fits[0][0][short]: ARC`
+  `P201205010027.fits[0][0][short]: FLAT`
+  `P201205010028.fits[0][0][short]: FLAT`
+  `P201205010029.fits[0][0][short]: FLAT`
+  `P201205010030.fits[0][0][short]: FLAT`
+  `P201205010031.fits[0][0][short]: FLAT`
+  `P201205010057.fits[0][0][short]: LTT4364`
   
 
 The observations were made with the RSS spectrograph at moderate resolution.   A tarball containing all fo the files is available [http://pysalt.salt.ac.za/tutorials/longslit_tut.tar.gz here].
