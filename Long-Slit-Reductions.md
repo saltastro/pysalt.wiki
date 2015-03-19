@@ -1,20 +1,6 @@
 his tutorial goes through all the steps to produce flux- and wavelength-calibrated 1-D spectra from longslit SALT observations using the PySALT 
 
-==Installation of PySALT==
-
-Please install the dependencies of PySALT prior to its installation.  Instructions for the full list of dependancies can be found on the [[PySALT Installation Instructions]].   Here are the quick instructions for installing PySALT once PyRAF and the other dependencies have been installed.
-
-  1.  Download the file http://pysalt.salt.ac.za/versions/pysalt.v0.42.tar.gz
-  2.  Move the file into your  iraf home directory and unpack it
-           -> tar zxvf pysalt.v0.42.tar.gz
-  3.  Add the following lines to your login.cl in your iraf directory
-           reset pysalt = "[dir]/pysalt/"
-           task  pysalt.pkg = "pysalt$pysalt.cl"
-           reset helpdb    = (envget("helpdb") // ",pysalt$lib/helpdb.mip")
-
-In the above example example [dir], should be the directory in which you unpacked the pysalt package.
-
-==Data for Tutorial==
+## Data for Tutorial
 
 The following data files will be used for this tutorial.  They include observations of a relatively bright AGN to monitor its variability.   The files include observations to fully calibrate the data and include the following files:
 
@@ -31,7 +17,7 @@ The following data files will be used for this tutorial.  They include observati
 
 The observations were made with the RSS spectrograph at moderate resolution.   A tarball containing all fo the files is available [http://pysalt.salt.ac.za/tutorials/longslit_tut.tar.gz here].
 
-==Basic Data Reductions==
+## Basic Data Reductions
 
 Most of the basic data reductions are already done by the pipeline, but we can step through this process to replicate what the pipeline is doing.   All the tasks are available to use in PyRAF and the basic data reductions for SALT are done using the '''saltred''' package.   The package can be loaded by starting PyRAF:
 
@@ -101,7 +87,7 @@ If you are on the ASTRO.CAPE server, you should be able to point to:  geomfile='
 
 Or alternativily, fill in the bit before /pysalt/ with the path to the pysalt version you are using.
 
-==Spectroscopic Wavelength Calibrations==
+## Spectroscopic Wavelength Calibrations
 
 All spectroscopic reductions are done using the saltspec package.  These include wavelength calibration, sky subtraction, aperture calibration, and flux calibration.  
 
@@ -120,7 +106,7 @@ The next step is rectify the images.  We are going to apply the same wavelength 
     caltype='line',  function='legendre', order='3', inttype='interp', w1='None', w2='None', dw='None', nw='None', blank='0.0', 
     clobber='yes', logfile='salt.log', verbose='yes')
 
-==Extraction of Spectra==
+## Extraction of Spectra
 
 Then we will sky-subtract the target observation.  At the moment, this is best done by identifying a sky section in the image.  So it will be helpful to bring image mfcbxgpP201111050105.fits up in a ds9 image and identify an off-sky portion for the image.  This can be done using specsky.
 
@@ -132,11 +118,11 @@ Finally we will extract the 1-D spectra.  After examining the image, identify th
  '''specextract'''(images='sxmfcbxgpP201205010024.fits', outfile='agn.txt', method='normal', section='[1006:1050]', thresh='3.0', 
     minsize='3.0', outformat='ascii', convert='yes', clobber='yes', logfile='salt.log', verbose='yes')
 
-==Flux Calibration==
+## Flux Calibration
 
 After extracting the spectra, sensitivity curves and flux calibration can be completed with '''specsens''' and '''speccal'''.    Extinction curves and calibration spectra are available as part of the PySALT data package.
 
-==Expected Result==
+## Expected Result
 
 Compare your result to that produced by Naomi van Jaarsveld during her NASSP Hons project with David Buckley in 2014
 
