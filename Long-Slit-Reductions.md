@@ -4,26 +4,26 @@ his tutorial goes through all the steps to produce flux- and wavelength-calibrat
 
 The following data files will be used for this tutorial.  They include observations of a relatively bright AGN to monitor its variability.   The files include observations to fully calibrate the data and include the following files:
 
-`  P201205010024.fits[0][0][short]: MCG-6-30-15`
-  `P201205010025.fits[0][0][short]: MCG-6-30-15`
-  `P201205010026.fits[0][0][short]: ARC`
-  `P201205010027.fits[0][0][short]: FLAT`
-  `P201205010028.fits[0][0][short]: FLAT`
-  `P201205010029.fits[0][0][short]: FLAT`
-  `P201205010030.fits[0][0][short]: FLAT`
-  `P201205010031.fits[0][0][short]: FLAT`
-  `P201205010057.fits[0][0][short]: LTT4364`
-  
+   P201205010024.fits[0][0][short]: MCG-6-30-15  
+   P201205010025.fits[0][0][short]: MCG-6-30-15  
+   P201205010026.fits[0][0][short]: ARC  
+   P201205010027.fits[0][0][short]: FLAT  
+   P201205010028.fits[0][0][short]: FLAT  
+   P201205010029.fits[0][0][short]: FLAT  
+   P201205010030.fits[0][0][short]: FLAT  
+   P201205010031.fits[0][0][short]: FLAT  
+   P201205010057.fits[0][0][short]: LTT4364   
+ 
 
-The observations were made with the RSS spectrograph at moderate resolution.   A tarball containing all fo the files is available [http://pysalt.salt.ac.za/tutorials/longslit_tut.tar.gz here].
+The observations were made with the RSS spectrograph at moderate resolution.   A tarball containing all of the files is available [http://pysalt.salt.ac.za/tutorials/longslit_tut.tar.gz here].
 
 ## Basic Data Reductions
 
 Most of the basic data reductions are already done by the pipeline, but we can step through this process to replicate what the pipeline is doing.   All the tasks are available to use in PyRAF and the basic data reductions for SALT are done using the '''saltred''' package.   The package can be loaded by starting PyRAF:
 
- -> '''pyraf''' 
- --> '''pysalt'''
- --> '''saltred'''
+   -> '''pyraf'''   
+   --> '''pysalt'''  
+   --> '''saltred'''  
 
 If the package has successfully been installed, you should see the '''pysalt''' and '''saltred''' packages load.  
 
