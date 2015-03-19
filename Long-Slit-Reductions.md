@@ -121,4 +121,4 @@ After extracting the spectra, sensitivity curves and flux calibration can be com
 
 ## Expected Result
 
-An example of a wavelength calibrated spectra as above is available [[http://pysalt.salt.ac.za/tutorials/MCG-6-30-15_0501.spec | here]]
+An example of a wavelength calibrated spectra as above is available [[here | http://pysalt.salt.ac.za/tutorials/MCG-6-30-15_0501.spec]]
