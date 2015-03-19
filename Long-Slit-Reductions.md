@@ -1,4 +1,4 @@
-his tutorial goes through all the steps to produce flux- and wavelength-calibrated 1-D spectra from longslit SALT observations using the PySALT 
+This tutorial goes through all the steps to produce flux- and wavelength-calibrated 1-D spectra from longslit SALT observations using the PySALT 
 
 ## Data for Tutorial
 
@@ -121,6 +121,4 @@ After extracting the spectra, sensitivity curves and flux calibration can be com
 
 ## Expected Result
 
-Compare your result to that produced by Naomi van Jaarsveld during her NASSP Hons project with David Buckley in 2014
-
-https://sciencewiki.salt.ac.za/index.php/File:Naomi_NASSPHonsReport_longslit.png (from her submitted project write-up)
+An example of a wavelength calibrated spectra as above is available [[http://pysalt.salt.ac.za/tutorials/MCG-6-30-15_0501.spec | here]]
