@@ -21,9 +21,9 @@ The observations were made with the RSS spectrograph at moderate resolution.   A
 
 Most of the basic data reductions are already done by the pipeline, but we can step through this process to replicate what the pipeline is doing.   All the tasks are available to use in PyRAF and the basic data reductions for SALT are done using the `saltred` package.   The package can be loaded by starting PyRAF:
 
-   -->   pyraf 
-   -->  pysalt   
-   -->  saltred   
+   -->   pyraf  
+   -->  pysalt  
+   -->  saltred    
 
 If the package has successfully been installed, you should see the `pysalt` and `saltred` packages load.  
 
@@ -64,9 +64,7 @@ To apply a flatfield correction, we will need to create the flatfields:
 
 The five flatfield images can be combined into a single frame by using  `saltcombine`. 
 
-  saltcombine(images="cbxgpP201205010027.fits,cbxgpP201205010028.fits,cbxgpP201205010029.fits,cbxgpP201205010030.fits,cbxgpP201205010031.fits",
-     outimage="masterflat.fits", combine="median", reject="None", mask='no', weight='no', blank='0.0', 
-     scale="None", statsec="", lthresh="", hthresh="", clobber='no', logfile="salt.log", verbose='yes', mode="h") 
+     saltcombine(images="cbxgpP201205010027.fits,cbxgpP201205010028.fits,cbxgpP201205010029.fits,cbxgpP201205010030.fits,cbxgpP201205010031.fits", outimage="masterflat.fits", combine="median", reject="None", mask='no', weight='no', blank='0.0', scale="None", statsec="", lthresh="", hthresh="", clobber='no', logfile="salt.log", verbose='yes', mode="h") 
 
 Note: It is suggested to apply an illumination correction to the master flat prior to applying that to the data by using `saltillum`. 
 
@@ -74,10 +72,7 @@ Note: It is suggested to apply an illumination correction to the master flat pri
 
 This can then be applied to the data set using  `saltflat`.
 
-   saltflat(images=
-   'cbxgpP201205010024.fits,cbxgpP201205010025.fits,cbxgpP201205010026.fits,cbxgpP201205010057.fits',    
-   outimages="", outpref='f',flatimage='imasterflat.fits',minflat='0',clobber='yes',
-   logfile='salt.log',verbose='yes')
+    saltflat(images='cbxgpP201205010024.fits,cbxgpP201205010025.fits,cbxgpP201205010026.fits,cbxgpP201205010057.fits',  outimages="", outpref='f',flatimage='imasterflat.fits',minflat='0',clobber='yes', logfile='salt.log',verbose='yes')
 
 
 Finally, the images from the different extensions can be mosaicked into a single frame.
