@@ -11,22 +11,26 @@ Instuctions for installing with Ureka
         * unpack the directory
         * change directory into the sip package and run the following:
 
-    python configure.py
-    make
-    sudo make install
+                python configure.py
+                make
+                sudo make install
 
    - install pyqt4
-        * download
-        * unpack
-        * cd 
-        * python configure.py
-        * make
-        * sudo make install
+        * download [pyqt4](http://www.riverbankcomputing.com/software/pyqt/download)
+        * unpack the directory
+        * change directory into the pyqt4 package and run the following:
 
-4.  install via pip the following packages:
-     pip install ccdproc 
-     pip install pyspectrograph
-     pip install aplpy
-     pip install pyephem 
+                python configure.py
+                make
+                sudo make install
+
+4.  Install via pip the following packages:
+
+        pip install astropy
+        pip install ccdproc 
+        pip install pyspectrograph
+        pip install aplpy
+        pip install pyephem 
  
 5. Follow the instructions for installing pysalt
+
