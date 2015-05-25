@@ -1,6 +1,6 @@
 Instuctions for installing with Ureka 
 
-1.  Install qt (either with your favorite package handler or via the [Qt stie](http://www.qt.io/download/))
+1.  Install qt (either with your favorite package manager or via the [Qt stie](http://www.qt.io/download/))
 
 
 2. Start a Ureka terminal (or if you have made Ureka your system python, then start any terminal)
