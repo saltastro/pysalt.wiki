@@ -1,4 +1,4 @@
-Instuctions for installing with Ureka 
+Instuctions for installing with [Ureka](http://ssb.stsci.edu/ureka/)
 
 1.  Install qt (either with your favorite package manager or via the [Qt stie](http://www.qt.io/download/))
 
