@@ -32,5 +32,5 @@ Instuctions for installing with Ureka
         pip install aplpy
         pip install pyephem 
  
-5. Follow the instructions for installing pysalt
+5. Follow the instructions for installing pysalt.  We highly recommend the additional step of creating an iraf directory in your home directory, and then running `mkiraf` in that directory to create the login.cl (or copy an already existing login.cl into that directory).
 
