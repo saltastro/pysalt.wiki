@@ -5,3 +5,4 @@ If you are downloading the package for the first time, we currently suggest that
 * [Instructions for installing PySALT](https://github.com/saltastro/pysalt/blob/master/README)
 * [[Dependencies of PySALT Development Version]]
 * [[Installing PySALT Development Version ]]
+* [[Installing with Ureka]]
