@@ -1,17 +1,20 @@
 Instuctions for installing with Ureka 
 
-1.  Start up Ureka terminal. 
+1.  Install qt (either with your favorite package handler or via the [Qt stie](http://www.qt.io/download/))
 
-2. Install qt
+
+2. Start a Ureka terminal (or if you have made Ureka your system python, then start any terminal)
 
 3.  Install pyqt 
    - install sip
-        * download
-        * unpack
-        * cd 
-        * python configure.py
-        * make
-        * sudo make install
+        * download [sip](http://www.riverbankcomputing.com/software/sip/download)
+        * unpack the directory
+        * change directory into the sip package and run the following:
+
+    python configure.py
+    make
+    sudo make install
+
    - install pyqt4
         * download
         * unpack
