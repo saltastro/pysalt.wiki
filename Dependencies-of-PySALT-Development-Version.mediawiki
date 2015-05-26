@@ -18,12 +18,12 @@ Additional required python packages:
     * numpy: v1.6.1
     * scipy: v0.9.0
     * matplotlib: v1.01
-    * astropy: v0.2
+    * astropy: v1.0
     * pyqt4: v2.6
     * pyephem: v3.7
     * aplpy: v0.9.8
     * pyds9: v1.3 
-    * pyspectrograph: 0.23
+    * pyspectrograph: 0.31
 
 
 Installation of the ATLAS and LAPACK libraries is also suggested for optimal performance.
