@@ -6,3 +6,4 @@ If you are downloading the package for the first time, we currently suggest that
 * [[Dependencies of PySALT Development Version]]
 * [[Installing PySALT Development Version ]]
 * [[Installing with Ureka]]
+* [[Installing on Ubuntu]]
