@@ -7,4 +7,4 @@ If you are downloading the package for the first time, we currently suggest that
 * [[Installing PySALT Development Version ]]
 * [[Installing with Ureka]]
 * [[Installing on Ubuntu]]
-* [[Installing with Yoesemite]]
+* [[Installing with Yosemite]]
