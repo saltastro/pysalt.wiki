@@ -1,1 +1,1 @@
-For installations on Yosemite, we suggest installing [Ureka](http://ssb.stsci.edu/ureka/) and then following the steps for [Installing with Ureka]
+For installations on Yosemite, we suggest installing [Ureka](http://ssb.stsci.edu/ureka/) and then following the steps for [[Installing with Ureka]].
