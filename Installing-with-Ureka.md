@@ -1,6 +1,8 @@
 Instuctions for installing with [Ureka](http://ssb.stsci.edu/ureka/)
 
-1.  Install qt (either with your favorite package manager or via the [Qt stie](http://www.qt.io/download/))
+1.  Install qt either with your favorite package manager or via the [Qt stie](http://www.qt.io/download/)). 
+
+If you download from the Qt site, there are a lot of extra add-ons that they have you download (almost 9GB!) and most of these are not needed so the download can be stripped down to the bare essentials.   The one other issue is that the installation will put qmake into a path in the Qt directory and not in a user path.  The only additional step will be to add that version of qmake somewhere onto your path so that it can be accessed during the PyQt4 install.   The Qt installs qmake under Qt/[version]/clang_64/bin/.
 
 
 2. Start a Ureka terminal (or if you have made Ureka your system python, then start any terminal)
