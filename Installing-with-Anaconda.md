@@ -1,7 +1,7 @@
 These installation instructions are for installing pysalt with Anaconda and assume that iraf is already installed on the system.  They assume you are starting on new installation, but that you have created an iraf directory in your home directory and have created a login.cl in that directory.  If you have not installed iraf, we current suggest using the [ureka](http://ssb.stsci.edu/ureka/) package installer for its installation.
 
      #set up the virtual environment
-     conda create --name pysalt 
+     conda create --name pysalt python=2.7
      source activate pysalt 
    
      #install conda packages
