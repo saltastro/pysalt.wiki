@@ -8,3 +8,4 @@ If you are downloading the package for the first time, we currently suggest that
 * [[Installing with Ureka]]
 * [[Installing on Ubuntu]]
 * [[Installing with Yosemite]]
+* [[Installing with Anaconda]]
