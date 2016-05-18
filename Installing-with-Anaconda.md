@@ -12,7 +12,7 @@ These installation instructions are for installing pysalt with Anaconda and assu
      conda install -c astropy aplpy ccdproc 
   
      # install pip packages
-     pip install pyraf pyspectrograph pywcs pyfits pyephem
+     pip install pyspectrograph pywcs pyfits pyephem
 
      #download development version pysalt and add to login.cl
      cd iraf
