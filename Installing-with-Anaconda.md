@@ -4,11 +4,11 @@ These installation instructions are for installing pysalt with Anaconda and assu
      conda config --add channels http://ssb.stsci.edu/astroconda
 
      #set up the virtual environment
-     conda create --name pysalt python=2.7 iraf pyraf stsci
+     conda create --name pysalt python=2.7
      source activate pysalt 
    
      #install conda packages
-     conda install astropy scipy matplotlib pyqt 
+     conda install astropy scipy matplotlib pyqt iraf pyraf stsci
      conda install -c astropy aplpy ccdproc 
   
      # install pip packages
