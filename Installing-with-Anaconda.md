@@ -8,7 +8,7 @@ These installation instructions are for installing pysalt with Anaconda and assu
      source activate pysalt 
    
      #install conda packages
-     conda install astropy scipy matplotlib pyqt iraf pyraf stsci
+     conda install astropy scipy matplotlib pyqt=4 iraf pyraf stsci
      conda install -c astropy aplpy ccdproc 
   
      # install pip packages
