@@ -8,7 +8,7 @@ These installation instructions are for installing pysalt with Anaconda and assu
      source activate pysalt 
    
      #install conda packages
-     conda install astropy scipy matplotlib pyqt=4 iraf pyraf stsci
+     conda install astropy scipy matplotlib pyqt=4 iraf pyraf stsci pyds9
      conda install -c astropy aplpy ccdproc 
   
      # install pip packages
@@ -18,9 +18,3 @@ These installation instructions are for installing pysalt with Anaconda and assu
      cd iraf
      printf '%s\n%s\n' 'reset pysalt     = home$pysalt/' 'task  pysalt.pkg = pysalt$pysalt.cl' >> login.cl
      git clone https://github.com/saltastro/pysalt.git
-
-     #pyds9 is only needed for proptools and can be skipped for non-MOS users
-     wget hea-www.harvard.edu/RD/download/pyds9/pyds9-1.6.tar.gz
-     tar -xvf pyds9-1.6.tar.gz
-     cd pyds9-1.6
-     python setup.py install
