@@ -1,4 +1,4 @@
-These installation instructions are for installing pysalt with Anaconda and assume that iraf is already installed on the system.  They assume you are starting on new installation, but if you already have iraf installed, you can skip the installation of that.  If you have not installed iraf, we current suggest using the [astroconda](http://astroconda.readthedocs.io/en/latest/installation.html) channel for its installation.
+These installation instructions are for installing pysalt with [Anaconda](https://www.continuum.io/downloads).  They assume you are starting on new installation, but if you already have IRAF installed, you can skip the installation of that included below. Anaconda works from the bash shell, so if you are not using bash, execute 'bash -l' before running the following commands.
 
      #set up astroconda for the download an
      conda config --add channels http://ssb.stsci.edu/astroconda
