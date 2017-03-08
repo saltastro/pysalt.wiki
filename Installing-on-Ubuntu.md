@@ -34,7 +34,7 @@ The following script has successfully installed `pysalt` along with all dependan
 
      #download pysalt and add to login.cl
      wget http://pysalt.salt.ac.za/versions/pysalt.v0.47.tar.gz
-     tar zxvf pysalt.v0.47.tar.gz
+     tar zxvf pysalt.v0.50.tar.gz
      printf '%s\n%s\n' 'reset pysalt     = home$pysalt/' 'task  pysalt.pkg = pysalt$pysalt.cl' >> login.cl
 
      #pyds9 is only needed for proptools and can be skipped for non-MOS users
