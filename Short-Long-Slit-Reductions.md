@@ -1,4 +1,6 @@
-This tutorial goes through all the steps to produce flux- and wavelength-calibrated 1-D spectra from longslit SALT observations using the PySALT.   It assumes the data have been passed through the pipeline already and cosmic ray cleaned.  These examples are run in the pyraf environment, but they can also be run as a [script](https://github.com/crawfordsm/zSALT/blob/master/zsalt/specred.py).
+This tutorial goes through all the steps to produce flux- and wavelength-calibrated 1-D spectra from longslit SALT observations using the PySALT.   The data are available [here](http://pysalt.salt.ac.za/tutorials/reduced_longslit_tut.tar.gz).
+
+It assumes the data have been passed through the pipeline already and cosmic ray cleaned.  These examples are run in the pyraf environment, but they can also be run as a [script](https://github.com/crawfordsm/zSALT/blob/master/zsalt/specred.py).
 
 All spectroscopic reductions are done using the saltspec package.  These include wavelength calibration, sky subtraction, aperture calibration, and flux calibration.  The package can be loaded by doing the following:
 
