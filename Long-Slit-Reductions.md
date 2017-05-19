@@ -91,7 +91,7 @@ All spectroscopic reductions are done using the saltspec package.  These include
 After loading the `saltspec` package, the first step is to determine the wavelength calibration for your data.   The wavelength calibration is done by identifying lines of a known spectra in an Arc lamp. 
 Download the appropriate (check the 'LAMPID' header in the ARC fits file) line atlas from http://pysalt.salt.ac.za/lineatlas/lineatlas.html .
 
-See https://sciencewiki.salt.ac.za/index.php/SALTSPEC_Wavelength_Calibration_Tutorial for usage details of the task `specidentify`. 
+See https://github.com/saltastro/pysalt/wiki/Short-Long-Slit-Reductions for usage details of the task `specidentify`. 
 
     specidentify(images='mfcbxgpP201205010026.fits', linelist='Ar.txt', outfile='db.sol', guesstype='rss', guessfile="", 
     automethod='Matchlines', function='legendre', order='3', rstep='200', rstart='middlerow', mdiff='20', thresh='3', niter='5', 
