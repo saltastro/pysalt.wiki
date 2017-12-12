@@ -73,5 +73,7 @@ Then create the calibration curve by applying the standard star measurement.  Th
    
 Finally, to return a relative flux calibrated spectra (the overall normalization may not be correct due to changes in the SALT pupil and vignetting), the calibration file has to be applied to the observations:
 
-      
+      SPECCAL spec.txt outfile=spec_cal.txt calfile= mltt4364.dat 
+      extfile=suth_extinct.dat  airmass=1.1889 exptime=60.2 clobber=yes 
+      logfile=salt.log verbose=yes
 
