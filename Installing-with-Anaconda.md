@@ -8,7 +8,7 @@ These installation instructions are for installing pysalt with [Anaconda](https:
      source activate pysalt 
    
      #install conda packages
-     conda install astropy scipy matplotlib pyqt=4 iraf pyraf stsci pyds9
+     conda install astropy=2 scipy matplotlib pyqt=4 iraf pyraf stsci pyds9
      conda install -c astropy aplpy ccdproc 
   
      # install pip packages
